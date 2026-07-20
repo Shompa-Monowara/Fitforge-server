@@ -354,9 +354,8 @@ app.delete("/plans/:planId/reviews/:reviewId", verifyToken, async (req: AuthRequ
 });
 
 // ===============================================
-// ITEMS (Assignment-required route naming: /items/add, /items/manage)
-// These mirror the Plans CRUD above but use the exact route names
-// specified in the assignment doc (Section 8 & 9).
+// ITEMS (Assignment-required route naming: /items/add, /items/manage
+
 // ===============================================
 
 // Protected Page: Add Items (/items/add)
